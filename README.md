@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36727020/README.md)<div align="center">
-
 # DevOps & Cloud Engineer
 
 **AWS · Kubernetes · Infrastructure as Code · CI/CD**
