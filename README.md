@@ -1,8 +1,18 @@
+<div align="center">
+
 # DevOps & Cloud Engineer
 
 **AWS · Kubernetes · Infrastructure as Code · CI/CD**
 
 Building cloud infrastructure, automating application delivery and exploring practical approaches to security and observability.
+
+<p align="center">
+  <a href="https://www.credly.com/badges/0fcafc20-d2f2-4227-87a3-3f99d74691b2/public_url">
+    <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="120" alt="AWS Certified Solutions Architect – Associate">
+  </a>
+</p>
+
+**[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/0fcafc20-d2f2-4227-87a3-3f99d74691b2/public_url)**
 
 [Featured projects](#featured-projects) · [Technical stack](#technical-stack) · [All repositories](https://github.com/bmajczak?tab=repositories)
 
